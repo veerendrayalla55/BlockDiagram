@@ -1,0 +1,9 @@
+1 .Design the hardware enclosure with ESP32 connected to ultrasonic sensor and GPS module.
+2.Develop firmware on ESP32 to collect bin level data and send location coordinates.
+3.Integrate Wi-Fi/GSM module for real-time communication to cloud server.
+4.Configure MQTT/HTTP protocols for transmitting sensor data.
+5 .Store incoming data in cloud database with timestamps and geolocation tags.
+6 .Build a mobile/web dashboard showing live bin statuses on city maps.
+7.Implement alerts/notifications when bins reach threshold levels.
+8.Optimize collection routes based on priority of filled bins.
+9.Conduct pilot testing in select city wards before full-scale deployment.
